@@ -1,0 +1,1 @@
+{"id":"b2c3d4e5-f6a7-8901-bcde-f12345678901","timestamp":"2024-11-15T11:00:00Z","method":"GET","path":"/api/users","query":{"limit":["10"],"page":["1"]},"headers":{"Accept":["application/json"],"Authorization":["[REDACTED]"],"X-Api-Version":["2024-11-01"]},"body":"","body_size":0,"content_type":"","remote_addr":"127.0.0.1:54322","duration":800000,"status_code":200}

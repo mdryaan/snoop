@@ -1,0 +1,30 @@
+{
+  "ref": "refs/heads/main",
+  "before": "0000000000000000000000000000000000000000",
+  "after": "abc123def456abc123def456abc123def456abc1",
+  "repository": {
+    "id": 123456789,
+    "name": "snoop",
+    "full_name": "mdryaan/snoop",
+    "private": false,
+    "html_url": "https://github.com/mdryaan/snoop"
+  },
+  "pusher": {
+    "name": "mdryaan",
+    "email": "alikhurshid842001@gmail.com"
+  },
+  "commits": [
+    {
+      "id": "abc123def456abc123def456abc123def456abc1",
+      "message": "feat: add webhook support",
+      "timestamp": "2024-11-15T10:25:00Z",
+      "author": {
+        "name": "mdryaan",
+        "email": "alikhurshid842001@gmail.com"
+      },
+      "added": ["internal/webhook/handler.go"],
+      "modified": ["README.md"],
+      "removed": []
+    }
+  ]
+}

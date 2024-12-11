@@ -1,0 +1,16 @@
+# snoop configuration file
+# Place this at ~/.snoop.yaml or pass via --config flag.
+
+host: 127.0.0.1
+port: 9000
+output: pretty       # pretty | json
+no_color: false
+max_body: 2048
+response_code: 200
+response_body: ""
+cors: false
+
+ignore_paths:
+  - /health
+  - /ping
+  - /favicon.ico
