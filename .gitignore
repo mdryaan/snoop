@@ -1,0 +1,12 @@
+bin/
+*.exe
+*.test
+*.out
+*.ndjson
+*.log
+.env
+.DS_Store
+vendor/
+dist/
+cover.out
+coverage.html
