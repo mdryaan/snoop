@@ -25,20 +25,7 @@
 
 ## Architecture
 
-```mermaid
-flowchart LR
-    Client -->|HTTP Request| Server
-    Server --> Middleware["Middleware\n(RequestID, CORS)"]
-    Middleware --> Handler
-    Handler --> Parser["Request\nParser"]
-    Parser --> Sanitizer["Header\nSanitizer"]
-    Sanitizer --> MultiLogger
-    MultiLogger --> ConsoleLogger["Console\nLogger"]
-    MultiLogger --> FileLogger["File\nLogger (NDJSON)"]
-    Handler --> MemoryStore["Memory\nStore (ring buf)"]
-    MemoryStore -.->|snoop replay| Replayer
-    Replayer -->|HTTP| TargetServer["Target\nServer"]
-```
+![Architecture diagram](./docs/architecture.png)
 
 ---
 
@@ -178,9 +165,3 @@ snoop completion zsh > "${fpath[1]}/_snoop"
 # Fish
 snoop completion fish | source
 ```
-
----
-
-## License
-
-[MIT](LICENSE) © 2024 mdryaan
